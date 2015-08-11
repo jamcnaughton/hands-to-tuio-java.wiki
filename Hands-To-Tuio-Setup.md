@@ -1,4 +1,4 @@
-Before running either the [compiled version](http://code.google.com/p/hands-to-tuio-java/downloads/detail?name=HandsTUIO.zip) in the downloads or the development build you must have OpenNI, the SensorKinect Driver and NITE installed.
+Before running either the [compiled version](https://github.com/jamcnaughton/hands-to-tuio-java/releases/download/v1.0/HandsTUIO.zip) in the downloads or the development build you must have OpenNI, the SensorKinect Driver and NITE installed.
 
 # Setting up OpenNI, Primesense & NITE #
 
